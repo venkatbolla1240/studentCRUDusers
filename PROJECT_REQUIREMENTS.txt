@@ -1,0 +1,18 @@
+Project requirement
+
+The existing Student CRUD application is developed using MERN stack with MongoDB Atlas and is working perfectly. Add Admin and User credentials while retaining the same CSS and existing student CRUD functionality.
+
+Admin:
+- Login using credentials.
+- View and add students.
+- Display the Actions column with Edit and Delete buttons.
+- Edit and delete student records.
+
+User:
+- Login using credentials.
+- View student details.
+- Allow the Add Student form and add operation.
+- Do not display the Actions column or Edit/Delete controls.
+- Block edit and delete operations at the backend as well.
+
+Keep the existing MongoDB Atlas student records and provide a project that can be run locally and deployed to Vercel after environment variables are configured.
